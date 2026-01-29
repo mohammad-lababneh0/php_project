@@ -1,0 +1,78 @@
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Tahoma, sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #4e73df, #1cc88a);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* صندوق المحتوى */
+.container {
+    background: #fff;
+    width: 350px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* العناوين */
+.container h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* الحقول */
+.container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* زر الإرسال */
+.container button {
+    width: 100%;
+    padding: 10px;
+    background: #4e73df;
+    border: none;
+    color: #fff;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.container button:hover {
+    background: #2e59d9;
+}
+
+/* روابط */
+.container a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #1cc88a;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.container a:hover {
+    text-decoration: underline;
+}
+
+/* رسالة خطأ أو نجاح */
+.message {
+    margin-bottom: 15px;
+    color: red;
+    font-size: 14px;
+}
